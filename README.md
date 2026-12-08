@@ -8,6 +8,8 @@ A small Codex skill for syntax-aware, read-only code investigations. It uses `as
 2. In Codex, try `$skill-installer Install https://github.com/oviava/ast-grep-codex/tree/main/skills/ast-grep`. No Claude marketplace setup is needed.
 3. In a new Codex turn, try: `$ast-grep Find client.request calls with three arguments in src. Show paths and line numbers.`
 
+The skill is manual-only. Invoke it with `$ast-grep`; Codex will not select it automatically.
+
 If you already cloned this repo, you can install the skill without fetching it again. From the repository root:
 
 ```sh

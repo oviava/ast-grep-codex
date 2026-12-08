@@ -1,0 +1,7 @@
+interface:
+  display_name: "ast-grep"
+  short_description: "Investigate code by matching syntax"
+  default_prompt: "Use $ast-grep to trace relevant code and cite file paths and lines."
+
+policy:
+  allow_implicit_invocation: false
